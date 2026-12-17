@@ -1,0 +1,38 @@
+{
+  "topic": "",
+  "writer": "your script file",
+  "voice": "bella",
+  "photos": 0,
+  "videoSeconds": 17,
+  "totalSeconds": 53.7,
+  "stageSeconds": {
+    "voice": 18.4,
+    "sound": 0.5,
+    "render": 33.4,
+    "finish": 1.3
+  },
+  "captionLetterMatch": 0.99,
+  "apiCostUsd": 0,
+  "file": {
+    "programs": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "30/1"
+      },
+      {
+        "codec_name": "aac",
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "17.000000",
+      "size": "5742038"
+    }
+  },
+  "claimsToCheck": [
+    "Low Tide is a made-up brand for this sample. Do not present it as a real client."
+  ]
+}

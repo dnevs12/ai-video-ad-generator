@@ -1,0 +1,70 @@
+{
+  "brand": "Chillcha",
+  "descriptor": "Iced Matcha Kit",
+  "package": "box",
+  "palette": {
+    "dark": "#14201a",
+    "light": "#eef6e4",
+    "main": "#6fa84a",
+    "pop": "#ff7a59"
+  },
+  "hook": {
+    "type": "hook",
+    "say": "It's seven fifty. Your lecture starts at eight. And you haven't had a single sip of anything.",
+    "headline": "Seven Fifty. Lecture Soon."
+  },
+  "problem": {
+    "type": "problem",
+    "say": "Long lines. Late nights. No time. Sound familiar?",
+    "items": [
+      "Long lines",
+      "Late nights",
+      "No time"
+    ]
+  },
+  "product": {
+    "type": "product",
+    "say": "Meet Chillcha. It's an iced matcha kit made for busy students.",
+    "headline": "Meet Chillcha"
+  },
+  "features": {
+    "type": "features",
+    "say": "Quick mix. Ice cold. Dorm friendly. That's your morning, sorted.",
+    "items": [
+      {
+        "icon": "clock",
+        "text": "Quick mix"
+      },
+      {
+        "icon": "snowflake",
+        "text": "Ice cold"
+      },
+      {
+        "icon": "house",
+        "text": "Dorm friendly"
+      }
+    ]
+  },
+  "cta": {
+    "type": "cta",
+    "say": "Grab your Chillcha kit today and make tomorrow's first class easier.",
+    "headline": "Grab Your Kit",
+    "button": "Shop now"
+  },
+  "postCaption": "Iced matcha, made simple for students who are always running late. Meet the Chillcha kit.",
+  "hashtags": [
+    "matcha",
+    "icedmatcha",
+    "studentlife",
+    "collegemorning",
+    "matchakit"
+  ],
+  "claimsToCheck": [
+    "No brand name was given, so 'Chillcha' is an invented name. Please confirm or replace it.",
+    "No product facts were given. Please confirm what is in the kit.",
+    "Confirm that the kit is quick to mix, and about how long it takes.",
+    "Confirm that the kit works in a dorm, with no special equipment.",
+    "'Shop now' assumes the kit can be bought online. Please confirm how customers order.",
+    "The hook's 7:50 lecture scene is a made-up example, not a fact about the product."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "brand": "Low Tide",
+  "descriptor": "cold brew coffee",
+  "package": "can",
+  "palette": { "dark": "#10222b", "light": "#f4efe2", "main": "#0f6f78", "pop": "#ff8552" },
+  "hook": { "type": "hook", "say": "Eight a.m. class. The coffee line is out the door.", "headline": "Class starts in four minutes" },
+  "problem": { "type": "problem", "say": "Long lines. Melted ice. And a lecture you are already late for.", "items": ["Long lines", "Melted ice", "Already late"] },
+  "product": { "type": "product", "say": "This is Low Tide. Cold brew coffee, in a can.", "headline": "Cold brew, in a can" },
+  "features": { "type": "features", "say": "Grab it cold. Skip the line. Fits in your backpack.", "items": [{ "icon": "snowflake", "text": "Grab it cold" }, { "icon": "clock", "text": "Skip the line" }, { "icon": "backpack", "text": "Fits in your backpack" }] },
+  "cta": { "type": "cta", "say": "Put one in your bag tonight. Thank yourself at eight.", "headline": "Pack one tonight", "button": "Find Low Tide" },
+  "postCaption": "For everyone whose first class starts before they do. (Concept ad: Low Tide is a made-up brand.)",
+  "hashtags": ["coldbrew", "collegelife", "conceptad", "motiondesign", "reels"],
+  "claimsToCheck": ["Low Tide is a made-up brand for this sample. Do not present it as a real client."]
+}
